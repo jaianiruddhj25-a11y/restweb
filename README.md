@@ -80,6 +80,7 @@ Publish the website in the given URL.
 <article class="food-card"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Ice cream dessert"><div><h3>Baba Divine Vanilla Sundae</h3><p>Creamy vanilla ice cream with toppings.</p><b>₹120</b></div></article>
 <article class="food-card"><img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=700&q=80" alt="Fresh lime drink"><div><h3> Coolie Fresh Lime Cooler</h3><p>Refreshing lime, mint and sparkling water.</p><b>₹80</b></div></article>
 </div></main><footer class="footer"><p>© 2026 POWERHOUSE RESTAURANT· Designed by <strong>J Jai Aniruddh/strong></p></footer></body></html>
+```
 
 ## OUTPUT:
 c:\Users\acer\Pictures\Screenshots\Screenshot 2026-12-15 093058.png
